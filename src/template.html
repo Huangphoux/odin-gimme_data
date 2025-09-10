@@ -8,13 +8,30 @@
         <link rel="icon" href="https://fav.farm/🔥" />
     </head>
     <body>
-        <p>Todo List !</p>
+        <div class="title">Gimme yo Data !</div>
 
-        <dialog closedby="any"></dialog>
+        <form novalidate>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required />
 
-        <div class="todo-list">
-            <ul class="lists"></ul>
-            <ul class="list"></ul>
-        </div>
+            <label for="country">Country</label>
+            <input type="text" name="country" id="country" required />
+
+            <label for="postal">Postal Code</label>
+            <input type="text" name="postal" id="postal" required />
+
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" required />
+
+            <label for="password-confirm">Confirm Password</label>
+            <input
+                type="password"
+                name="password-confirm"
+                id="password-confirm"
+            />
+        </form>
+
+        <p>Oops! It seems that I have forgotten to put a submit button here.</p>
+        <p>Oh well! Keep your filthy informations to yourself then!</p>
     </body>
 </html>
