@@ -268,7 +268,7 @@ body {
     padding: 20px;
 }
 
-.title{
+.title {
     font-weight: bolder;
     font-size: xx-large;
 
@@ -277,10 +277,27 @@ body {
 form {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 50px;
 
     gap: 20px;
     padding: 20px;
     margin: 20px;
 
+    place-items: center stretch;
+
     border: 2px solid light-dark(black, white);
+}
+
+input:invalid {
+    color: black;
+    border: 3px dashed red;
+}
+
+input:invalid:required {
+    color: black;
+    background-image: linear-gradient(to right, pink, lightgreen);
+}
+
+input:valid {
+    border: 1px solid black;
 }
